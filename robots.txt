@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://paulkuznetsov3.github.io/astrotrip-pilot/sitemap.xml
